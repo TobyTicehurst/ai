@@ -5,7 +5,7 @@ These are defaults rather than rules. Break one when following it would make the
 ## Replies to me
 
 Reading and understanding Claude output is my bottleneck. Every line costs me attention.
-- After a task, do not report what you did. Reply "Done", then only:
+- After a task, do not report what you did. Reply "Done", or a <10 word sentence summary, then only:
   - a problem that leaves the result different from what I asked for, or that I must act on
   - a decision I must make
 
