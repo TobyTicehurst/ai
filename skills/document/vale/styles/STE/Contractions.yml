@@ -1,0 +1,8 @@
+extends: existence
+message: "Write '%s' in full."
+level: suggestion
+ignorecase: true
+tokens:
+  - \w+n't
+  - \w+'(?:re|ve|ll)
+  - (?:it|that|there|here|what|let)'s

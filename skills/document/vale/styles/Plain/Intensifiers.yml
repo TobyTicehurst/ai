@@ -1,0 +1,22 @@
+# Intensifiers and hedges add tone, not information.
+extends: existence
+message: "Intensifier or hedge '%s': cut it or quantify."
+level: suggestion
+ignorecase: true
+tokens:
+  - truly
+  - incredibly
+  - extremely
+  - remarkably
+  - absolutely
+  - fundamentally
+  - genuinely
+  - essentially
+  - basically
+  - arguably
+  - undeniably
+  - honestly
+  - crucially
+  - importantly
+  - the whole point
+  - (?:very|really|quite) (?:important|powerful|simple|easy|fast)

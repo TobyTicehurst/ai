@@ -1,0 +1,8 @@
+# Em-dashes are a strong marker of AI-style prose and usually hide a second sentence.
+extends: existence
+message: "Use a full stop, colon, comma or brackets instead of an em-dash."
+level: warning
+nonword: true
+tokens:
+  - '—'
+  - '\s--\s'

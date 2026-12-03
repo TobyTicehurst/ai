@@ -1,0 +1,9 @@
+# Noun clusters: three nouns at most.
+extends: sequence
+message: "A cluster of more than three nouns starts at '%s'. Add a preposition or a hyphen."
+level: suggestion
+tokens:
+  - tag: NN|NNS|NNP
+  - tag: NN|NNS|NNP
+  - tag: NN|NNS|NNP
+  - tag: NN|NNS|NNP

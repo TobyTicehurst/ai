@@ -1,0 +1,12 @@
+# One meaning for each modal: "can" for ability, "must" for obligation, "will" for the future.
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  may: can
+  might: can
+  should: must
+  shall: must
+  could: can
+  ought to: must

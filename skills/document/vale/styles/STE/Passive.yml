@@ -1,0 +1,8 @@
+# Active voice: always in instructions, where possible in descriptions.
+extends: existence
+message: "'%s' looks passive. Name who or what does the action."
+level: suggestion
+ignorecase: true
+raw:
+  - \b(?:am|are|is|was|were|be|been|being)\b\s+
+  - (?:\w+ed|built|done|found|given|held|kept|known|made|read|run|seen|sent|set|shown|taken|written)\b

@@ -1,0 +1,10 @@
+# Closing maxims and summary lines repeat what the reader has just read.
+extends: existence
+message: "Closing maxim or summary line: delete it or state the fact."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '(?:^|[.!?]\s+)that(?:''s| is) (?:the whole|all there is|it|the point|the trick|the key)\b'
+  - '\b(?:in short[,:]|in summary|in conclusion|to summari[sz]e|to recap|to sum up|the bottom line|the takeaway|the upshot)'
+  - '\bthe key (?:insight|takeaway|idea) (?:is|here)\b'
