@@ -1,0 +1,22 @@
+# Sentences that talk about the writing instead of the subject. These usually
+# come from a prompt instruction ("use simple language") leaking into the text.
+extends: existence
+message: "'%s' talks about the writing instead of the subject. Delete it or state the point."
+level: warning
+ignorecase: true
+tokens:
+  - in simple (?:terms|language|words)
+  - simply put
+  - put simply
+  - to put it (?:simply|plainly|another way)
+  - in plain (?:english|language|terms)
+  - in other words
+  - broken down into
+  - here(?:'s| is) (?:a|an|the) (?:breakdown|overview|summary|description|explanation|look)
+  - let(?:'s| us) (?:break|walk)
+  - this (?:document|guide|section|page|readme) (?:will|aims|provides|describes|explains|covers|outlines|walks)
+  - as (?:mentioned|noted|described|discussed|stated) (?:above|earlier|previously|below)
+  - (?:please )?note that
+  - keep in mind that
+  - for (?:clarity|simplicity|brevity|the sake of)
+  - a (?:concise|brief|quick|simple|clear|high-level) (?:summary|overview|explanation|description|guide|introduction)

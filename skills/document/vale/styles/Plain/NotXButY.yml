@@ -1,0 +1,10 @@
+# "Not X but Y" contrasts: a common AI rhythm that delays the point.
+extends: existence
+message: "'Not X but Y' contrast: say what it is."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\bnot (?:just|only|merely|simply) [^.;:]{1,60}?,? (?:but|it''s|it is)\b'
+  - '\b(?:it''s|it is|this is|that''s|that is) not [^.;:]{1,40}?[,;] (?:it''s|it is)\b'
+  - '\bisn''t (?:just )?(?:a |an |the )?[^.;:]{1,40}?[,;] it''s\b'

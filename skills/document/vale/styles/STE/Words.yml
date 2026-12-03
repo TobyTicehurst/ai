@@ -1,0 +1,37 @@
+# Common words that Simplified Technical English replaces with a shorter one.
+# This is a starter list in the spirit of the standard, not its dictionary.
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  utili[sz]e: use
+  utili[sz]es: uses
+  utili[sz]ed: used
+  perform: do
+  performs: does
+  carry out: do
+  ensure: make sure
+  ensures: makes sure
+  commence: start
+  initiate: start
+  terminate: stop
+  prior to: before
+  subsequent to: after
+  in order to: to
+  in the event that: if
+  in the event of: if
+  due to the fact that: because
+  assist: help
+  additional: more
+  sufficient: enough
+  numerous: many
+  obtain: get
+  require: need
+  requires: needs
+  attempt: try
+  modify: change
+  however: but
+  therefore: thus
+  whilst: while
+  upon: on

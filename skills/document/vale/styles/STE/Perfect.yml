@@ -1,0 +1,8 @@
+# Tenses: simple present, simple past and future only.
+extends: existence
+message: "'%s' is a perfect tense. Use the simple present or simple past."
+level: suggestion
+ignorecase: true
+raw:
+  - \b(?:has|have|had)\b\s+(?:not\s+)?
+  - (?:\w+ed|been|built|done|found|given|held|kept|known|made|read|run|seen|sent|set|shown|taken|written)\b

@@ -1,0 +1,34 @@
+# Single words that AI text overuses. Often fine as plain technical terms,
+# so these are suggestions, not warnings.
+extends: existence
+message: "'%s' is overused in AI-style text: is there a plainer word?"
+level: suggestion
+ignorecase: true
+tokens:
+  - seamless(?:ly)?
+  - robust(?:ly|ness)?
+  - leverag(?:es|ed|ing)
+  - leverage (?:the|our|its|their|existing|this)
+  - comprehensive(?:ly)?
+  - crucial
+  - pivotal
+  - paramount
+  - holistic(?:ally)?
+  - meticulous(?:ly)?
+  - intricate
+  - nuanced
+  - vibrant
+  - showcas(?:e|es|ed|ing)
+  - foster(?:s|ed|ing)?
+  - empower(?:s|ed|ing)?
+  - elevat(?:e|es|ed|ing)
+  - streamlin(?:e|es|ed|ing)
+  - boast(?:s|ed|ing)?
+  - landscape
+  - tapestry
+  - synergy
+  - effortless(?:ly)?
+  - unparalleled
+  - world-class
+  - battle-tested
+  - first-class

@@ -1,0 +1,7 @@
+# Descriptive text: six sentences at most in a paragraph.
+extends: occurrence
+message: "This paragraph has more than six sentences. Split it by topic."
+level: suggestion
+scope: paragraph
+max: 6
+token: '[.!?](?:\s|$)'

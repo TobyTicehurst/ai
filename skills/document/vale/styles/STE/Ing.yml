@@ -1,0 +1,26 @@
+# No -ing forms of verbs, unless the word is a technical name.
+extends: existence
+message: "'%s' is an -ing form. Rewrite with a simple verb, or add the word to the glossary if it is a technical name."
+level: suggestion
+ignorecase: true
+tokens:
+  - '[a-z]{3,}ing'
+exceptions:
+  - anything
+  - beginning
+  - building
+  - heading
+  - meaning
+  - opening
+  - setting
+  - settings
+  - spelling
+  - timing
+  - warning
+  - bring
+  - during
+  - everything
+  - nothing
+  - something
+  - string
+  - thing

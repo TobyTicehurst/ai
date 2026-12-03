@@ -1,0 +1,32 @@
+# Stock phrasing common in AI-generated text.
+extends: existence
+message: "AI-style phrase '%s': cut it or say it plainly."
+level: warning
+ignorecase: true
+tokens:
+  - delve(?:s|d)? into
+  - (?:a )?rich tapestry
+  - in today's (?:fast-paced|ever-changing|digital|modern)
+  - ever-(?:evolving|changing) (?:landscape|world)
+  - it(?:'s| is) worth noting
+  - it(?:'s| is) important to (?:note|remember|understand)
+  - (?:it should be|it must be) noted
+  - plays? a (?:crucial|pivotal|vital|key) role
+  - (?:a|stands as a) testament to
+  - at its (?:core|heart)
+  - when it comes to
+  - whether you(?:'re| are) an? \w+ or
+  - let's (?:dive|delve|explore|take a (?:closer )?look)
+  - here's the (?:thing|catch|kicker)
+  - navigat(?:e|ing) the complexities
+  - unlock(?:s|ing)? the (?:power|potential)
+  - (?:harness|leverag)(?:e|es|ing) the power
+  - game[- ]changer
+  - cutting[- ]edge
+  - (?:a )?seamless(?:ly)? integrat\w*
+  - serves as a
+  - in the realm of
+  - underscor(?:e|es|ed|ing) (?:the|that|how|why|its)
+  - embark(?:s|ed|ing)? on
+  - (?:a )?myriad of
+  - nestled

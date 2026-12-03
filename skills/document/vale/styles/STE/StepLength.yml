@@ -1,0 +1,7 @@
+# Instructions: 20 words at most.
+extends: occurrence
+message: "This list item has more than 20 words. An instruction has 20 words at most."
+level: suggestion
+scope: list
+max: 20
+token: '\b[\w''-]+\b'
